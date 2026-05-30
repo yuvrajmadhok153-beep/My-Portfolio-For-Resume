@@ -16,16 +16,15 @@ export const AboutSection = () => {
             </h3>
 
             <p className="text-muted-foreground">
-              With over 5 years of experience in web development, I specialize
-              in creating responsive, accessible, and performant web
-              applications using modern technologies.
+              I'm a passionate Full Stack Developer focused on building modern,
+              responsive, and user-friendly web applications using technologies
+              like React, Node.js, Express, and MongoDB.
             </p>
 
             <p className="text-muted-foreground">
-              I'm passionate about creating elegant solutions to complex
-              problems, and I'm constantly learning new technologies and
-              techniques to stay at the forefront of the ever-evolving web
-              landscape.
+              I enjoy turning ideas into real-world projects, solving problems
+              through clean code, and continuously improving my skills by learning
+              new tools and technologies in web development.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">

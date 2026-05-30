@@ -3,25 +3,35 @@ import { cn } from "@/lib/utils";
 
 const skills = [
   // Frontend
-  { name: "HTML/CSS", level: 95, category: "frontend" },
-  { name: "JavaScript", level: 90, category: "frontend" },
-  { name: "React", level: 90, category: "frontend" },
-  { name: "TypeScript", level: 85, category: "frontend" },
+  { name: "HTML", level: 95, category: "frontend" },
+  { name: "CSS", level: 90, category: "frontend" },
+  { name: "JavaScript", level: 88, category: "frontend" },
+  { name: "React.js", level: 85, category: "frontend" },
   { name: "Tailwind CSS", level: 90, category: "frontend" },
-  { name: "Next.js", level: 80, category: "frontend" },
+  { name: "Responsive Design", level: 85, category: "frontend" },
+  { name: "React Native (Expo & CLI)", level: 62, category: "frontend" },
 
   // Backend
-  { name: "Node.js", level: 80, category: "backend" },
-  { name: "Express", level: 75, category: "backend" },
+  // Backend
+  { name: "Node.js", level: 75, category: "backend" },
+  { name: "Express.js", level: 72, category: "backend" },
   { name: "MongoDB", level: 70, category: "backend" },
-  { name: "PostgreSQL", level: 65, category: "backend" },
-  { name: "GraphQL", level: 60, category: "backend" },
+  { name: "Mongoose", level: 72, category: "backend" },
+  { name: "REST API", level: 75, category: "backend" },
+  { name: "JWT Authentication", level: 70, category: "backend" },
+  { name: "Firebase", level: 65, category: "backend" },
+  { name: "Socket.io", level: 60, category: "backend" },
+  { name: "Cloudinary", level: 68, category: "backend" },
+  { name: "MVC Architecture", level: 72, category: "backend" },
+  { name: "API Integration", level: 78, category: "backend" },
 
   // Tools
-  { name: "Git/GitHub", level: 90, category: "tools" },
-  { name: "Docker", level: 70, category: "tools" },
-  { name: "Figma", level: 85, category: "tools" },
-  { name: "VS Code", level: 95, category: "tools" },
+  { name: "Git", level: 80, category: "tools" },
+  { name: "GitHub", level: 85, category: "tools" },
+  { name: "Postman", level: 70, category: "tools" },
+  { name: "Thunder Client", level: 80, category: "tools" },
+  { name: "Vercel & Netlify ", level: 75, category: "tools" },
+  { name: "Render", level: 70, category: "tools" },
 ];
 
 const categories = ["all", "frontend", "backend", "tools"];
